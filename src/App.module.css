@@ -1,0 +1,96 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  height: 100vh;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: white;
+  margin: 0;
+}
+
+.calculator {
+  height: 400px;
+  width: 300px;
+  max-width: 400px;
+  background-color: #a3a3a3;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.display {
+  width: 90%;
+  height: 42px;
+  background-color: aliceblue;
+  border-radius: 8px;
+  color: rgb(24, 24, 24);
+  font-size: 26px;
+  font-weight: 800;
+  text-align: right;
+  margin-bottom: 20px;
+  padding: 6px 12px;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nums {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.button {
+  height: 56px;
+  border-radius: 14px;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:hover {
+  background: rgb(40, 40, 39);
+}
+
+.operators {
+  display: flex;
+  gap: 8px;
+}
+
+.operatorsBtn {
+  background: rgb(255, 140, 0);
+  color: rgb(21, 20, 20);
+}
+
+.operatorsBtn:hover {
+  background: rgb(255, 165, 0);
+}
+
+.operatorClear {
+  background: rgb(186, 11, 11);
+}
+
+.operatorClear:hover {
+  background: rgb(231, 5, 5);
+}
